@@ -66,7 +66,12 @@ This part is made by using simple components for the steering system (not in BOM
 
 <img width="363" height="241" alt="image" src="https://github.com/user-attachments/assets/eec41923-b39a-45af-ba71-5bd964711f80" />
 
-## 5. Bill of materials
+
+## 5.Wiring
+
+<img width="1608" height="600" alt="image" src="https://github.com/user-attachments/assets/c3c4d299-10df-47f0-8dc1-7d65ea98ee64" />
+
+## 6. Bill of materials
 
 # RC Car Components & Procurement
 
