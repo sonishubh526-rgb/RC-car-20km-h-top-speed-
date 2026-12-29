@@ -115,7 +115,7 @@ The actual speed will be lower than this about ~20km/h due to friction and air r
 
 2.Wiring.md is a pdf file for wiring 
 
-3.all-cad-files.zip.zip is a zip file containing all CAD files
+3.all-cad-files.zip.zip is a zip file containing all CAD files,**CLICK VIEW RAW TO DOWLOAD ALL FILES**
 
 
 
