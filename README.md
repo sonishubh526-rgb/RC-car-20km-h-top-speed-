@@ -66,6 +66,7 @@ This part is made by using simple components for the steering system (not in BOM
 
 <img width="363" height="241" alt="image" src="https://github.com/user-attachments/assets/eec41923-b39a-45af-ba71-5bd964711f80" />
 
+The actual speed will be lower than this about ~20km/h due to friction and air resistance
 
 ## 5.Wiring
 
