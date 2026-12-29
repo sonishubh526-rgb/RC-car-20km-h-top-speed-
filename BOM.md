@@ -3,7 +3,6 @@
 # RC Car Components & Procurement
 
 **Exchange rate:** Conversion: INR × 0.0106778 = USD
-**Total cost:** ₹12,681+790 (3d printed parts) (≈ $137 USD)
 
 | No. | Component | Product Link | Price (INR) | Price (USD) | Qty. |
 |-----|-----------|--------------|-------------|-------------|------|
@@ -24,9 +23,8 @@
 | 15 | Shaft Coupler | [Robokits](https://robokits.co.in/mechanical-parts/coupling-and-springs/blue-aluminum-alloy-motor-shaft-coupling-55mm) | ₹80.00 | $0.85 | 2 |
 | 16 | Axle Plastic Sleeve (3mm-5mm) | [Robokits](https://ifuturetech.org/product/3mm-x-5mm-plastic-shaft-sleeve-spacer/) | ₹4.80 | $0.05 | 4 |
 | | **TOTAL** | | **₹12,681.70** | **$135.41** | |
-
+| 17 | 3d printed PETG motor mount and 3d printed PETG pillow cover of bearing | | 672 | $7.18 | (price of both) |
+| | **TOTAL** | | **₹13,353.7** | **$142.64** | |
 *USD prices are approximate, based on the exchange rate of December 29, 2026. Shipping and payment fees are excluded.*
 
 *Note: Screw prices are treated as pack prices (five screws per pack), not multiplied by the quantity column*
-
-*3d printed parts are not mentioned in this BOM,combined cost of both parts is 790*
