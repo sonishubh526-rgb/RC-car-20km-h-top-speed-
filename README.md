@@ -53,6 +53,7 @@ this is the full steering system:
 | Chassis fabrication | Manual cutting |
 | Steering mechanism | PVC sheets and simple mechanical components |
 
+**THERE IS NO CODE BECAUSE THE ESC DOESN'T REQUIRE IT**
 This part is made by using simple components for the steering system (not in BOM):
 <img width="1098" height="493" alt="Screenshot 2026-11-07 161606" src="https://github.com/user-attachments/assets/f153a9cf-e782-4fa0-8f36-f52b115f7fe9" />
 
@@ -115,6 +116,6 @@ The actual speed will be lower than this about ~20km/h due to friction and air r
 
 3.all-cad-files.zip.zip is a zip file containing all CAD files
 
-4.Code is code for the ESC
+
 
 
