@@ -54,6 +54,7 @@ this is the full steering system:
 | Steering mechanism | PVC sheets and simple mechanical components |
 
 **THERE IS NO CODE BECAUSE THE ESC DOESN'T REQUIRE IT**
+
 This part is made by using simple components for the steering system (not in BOM):
 <img width="1098" height="493" alt="Screenshot 2026-11-07 161606" src="https://github.com/user-attachments/assets/f153a9cf-e782-4fa0-8f36-f52b115f7fe9" />
 
