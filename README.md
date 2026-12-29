@@ -107,7 +107,7 @@ The actual speed will be lower than this about ~20km/h due to friction and air r
 
 ---
 
-##7.Guide to the repo:
+## 7.Guide to the repo:
 
 1.BOM.md is bill of materials
 
