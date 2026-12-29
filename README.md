@@ -107,5 +107,14 @@ The actual speed will be lower than this about ~20km/h due to friction and air r
 
 ---
 
+##7.Guide to the repo:
+
+1.BOM.md is bill of materials
+
+2.Wiring.md is a pdf file for wiring 
+
+3.all-cad-files.zip.zip is a zip file containing all CAD files
+
+4.Code is code for the ESC
 
 
